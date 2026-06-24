@@ -3,149 +3,122 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Invitacion digital de boda de Yare y Cris.">
-    <title>Boda Yare & Cris</title>
+    <meta name="description" content="Invitación digital de boda de Cristian y Yarenci.">
+    <title>Boda Cristian & Yarenci</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div class="opening" id="opening">
-      <div class="opening__art" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <p class="eyebrow">Nos casamos</p>
-      <h1>Yare & Cris</h1>
-      <p class="opening__date">05 de diciembre de 2026</p>
-      <button class="button button--primary" id="openInvitation" type="button">
-        Abrir invitación
-      </button>
-    </div>
+    <main class="invite" id="invite">
+      <section id="hero-section" class="section-card hero reveal-section">
+        <img
+          src="assets/hero-cover.png"
+          class="hero-cover-img"
+          alt="Invitación Cristian y Yarenci"
+        >
 
-    <main class="invite" id="invite" aria-live="polite">
-      <section class="section hero" id="portada">
-        <div class="hero__placeholder" aria-hidden="true">
-          <div class="arch">
-            <span class="leaf leaf--one"></span>
-            <span class="leaf leaf--two"></span>
-            <span class="leaf leaf--three"></span>
-          </div>
+        <div class="petals" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
-        <p class="eyebrow">Boda</p>
-        <h2>Yare & Cris</h2>
-        <p class="hero__copy">Con mucha ilusión queremos compartir este día contigo.</p>
+
+        <button class="hero-button" id="openInvitation" type="button">
+          ABRIR INVITACIÓN
+        </button>
       </section>
 
-      <section class="section" id="bienvenida">
-        <p class="eyebrow">Con amor</p>
-        <h2>Te invitamos a celebrar nuestra historia</h2>
-        <p>
-          Hay momentos que se vuelven eternos cuando se comparten con las personas que más queremos.
-          Gracias por acompañarnos en el inicio de esta nueva etapa.
-        </p>
-      </section>
+      <section id="countdown-section" class="section-card reveal-section">
+        <img
+          src="assets/countdown-cover.png"
+          class="section-cover-img"
+          alt="Cuenta regresiva para la boda de Cristian y Yarenci"
+        >
 
-      <section class="section pass" id="pase">
-        <p class="eyebrow">Pase personalizado</p>
-        <h2 id="guestName">Invitado especial</h2>
-        <div class="pass__details">
+        <div class="petals" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="countdown-overlay" aria-label="Cuenta regresiva para la boda">
           <div>
-            <span>Pases</span>
-            <strong id="guestPasses">1</strong>
+            <strong id="countdown-days">0</strong>
+            <span>Días</span>
           </div>
           <div>
-            <span>Mesa</span>
-            <strong id="guestTable">Por asignar</strong>
+            <strong id="countdown-hours">00</strong>
+            <span>Horas</span>
+          </div>
+          <div>
+            <strong id="countdown-minutes">00</strong>
+            <span>Minutos</span>
+          </div>
+          <div>
+            <strong id="countdown-seconds">00</strong>
+            <span>Segundos</span>
           </div>
         </div>
-        <p class="note">Presenta este pase al llegar al evento.</p>
+
+        <button class="countdown-next" id="countdownNext" type="button">
+          <span class="visually-hidden">Continuar a ceremonia y recepción</span>
+        </button>
       </section>
 
-      <section class="section date-section" id="fecha">
-        <p class="eyebrow">Nuestra fecha</p>
-        <h2>05 · 12 · 2026</h2>
-        <p>Recepción 5:00 PM · Ceremonia 6:00 PM</p>
-        <div class="countdown" id="countdown" aria-label="Cuenta regresiva para la boda">
-          <div><strong id="days">0</strong><span>Días</span></div>
-          <div><strong id="hours">0</strong><span>Horas</span></div>
-          <div><strong id="minutes">0</strong><span>Min</span></div>
-          <div><strong id="seconds">0</strong><span>Seg</span></div>
+      <section id="venue-section" class="section-card reveal-section">
+        <img
+          src="assets/venue-cover.png"
+          class="section-cover-img"
+          alt="Ceremonia y recepción"
+        >
+
+        <div class="venue-overlay">
+          <div class="venue-info-card ceremony-card">
+            <h3>Ceremonia</h3>
+            <p>La ceremonia se realizará en el mismo recinto del salón.</p>
+            <strong>5:00 PM</strong>
+          </div>
+
+          <div class="venue-info-card reception-card">
+            <h3>Recepción</h3>
+            <p>Acompáñanos a celebrar con cena, música y mucha alegría.</p>
+            <strong>6:30 PM</strong>
+          </div>
+
+          <a
+            class="maps-button"
+            href="https://maps.app.goo.gl/1fUnpHKR6TLzSmmV8"
+            target="_blank"
+            rel="noopener"
+          >
+            Ver en Google Maps
+          </a>
         </div>
       </section>
 
-      <section class="section place" id="lugar">
-        <p class="eyebrow">Lugar</p>
-        <h2>Restaurante El Lago</h2>
-        <p>56086 Tepetlaoxtoc de Hidalgo, Méx.</p>
-        <div class="map-placeholder" aria-label="Mapa decorativo placeholder">
+      <div class="section-divider" aria-hidden="true"><span>✿</span></div>
+
+      <section id="dresscode-section" class="section-card reveal-section">
+        <img
+          src="assets/dresscode-cover.png"
+          alt="Dress Code"
+          class="section-cover-img"
+        >
+
+        <div class="petals" aria-hidden="true">
           <span></span>
           <span></span>
           <span></span>
-          <strong>El Lago</strong>
-        </div>
-        <a class="button" href="https://maps.app.goo.gl/b9QDoeM4zpT7LGCu8" target="_blank" rel="noopener">
-          Ver ubicación
-        </a>
-      </section>
-
-      <section class="section" id="itinerario">
-        <p class="eyebrow">Itinerario</p>
-        <h2>Un día para recordar</h2>
-        <ol class="timeline">
-          <li><time>5:00 PM</time><span>Recepción de invitados</span></li>
-          <li><time>6:00 PM</time><span>Ceremonia</span></li>
-          <li><time>7:00 PM</time><span>Cena y brindis</span></li>
-          <li><time>8:30 PM</time><span>Baile y celebración</span></li>
-        </ol>
-      </section>
-
-      <section class="section dress" id="dress-code">
-        <p class="eyebrow">Dress code</p>
-        <h2>Elegante campestre</h2>
-        <p>
-          Te sugerimos colores suaves, telas frescas y un estilo cómodo para celebrar al aire libre.
-        </p>
-        <div class="swatches" aria-label="Paleta sugerida">
-          <span class="swatch swatch--olive"></span>
-          <span class="swatch swatch--sand"></span>
-          <span class="swatch swatch--beige"></span>
-          <span class="swatch swatch--coffee"></span>
-        </div>
-      </section>
-
-      <section class="section gifts" id="mesa-regalos">
-        <p class="eyebrow">Mesa de regalos</p>
-        <h2>Tu presencia es nuestro mejor regalo</h2>
-        <div class="gift-list">
-          <article>
-            <h3>Liverpool</h3>
-            <p>BODA YARE Y CRIS</p>
-            <p>Evento: 52024625</p>
-            <p>Fecha: 05/12/2026</p>
-          </article>
-          <article>
-            <h3>Amazon</h3>
-            <p>Mesa de regalos digital</p>
-            <a href="https://www.amazon.com.mx/wedding/share/Boda-Yare-Giohan" target="_blank" rel="noopener">
-              Abrir Amazon
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section rsvp" id="rsvp">
-        <p class="eyebrow">RSVP</p>
-        <h2>Confirma tu asistencia</h2>
-        <p>Nos ayudará mucho saber si podremos contar contigo en este día tan especial.</p>
-        <a class="button button--primary" id="rsvpButton" href="#" target="_blank" rel="noopener">
-          Confirmar por WhatsApp
-        </a>
-      </section>
-
-      <section class="section gallery" id="galeria">
-        <p class="eyebrow">Galería</p>
-        <h2>Momentos por venir</h2>
-        <div class="gallery__grid" aria-label="Galería placeholder">
+          <span></span>
           <span></span>
           <span></span>
           <span></span>
@@ -153,10 +126,116 @@
         </div>
       </section>
 
-      <section class="section closing" id="cierre">
-        <p class="eyebrow">Gracias por estar</p>
-        <h2>El amor se celebra mejor cuando se comparte.</h2>
-        <p>Yare & Cris</p>
+      <div class="section-divider" aria-hidden="true"><span>✿</span></div>
+
+      <section id="letters-section" class="section-card reveal-section">
+        <img
+          src="assets/letters-cover.png"
+          alt="Un mensaje para nuestro futuro"
+          class="section-cover-img"
+        >
+
+        <div class="petals" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><span>✿</span></div>
+
+      <section id="itinerary-section" class="section-card reveal-section">
+        <img
+          src="assets/itinerary-cover.png"
+          alt="Itinerario de nuestra boda"
+          class="section-cover-img"
+        >
+
+        <div class="petals" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><span>✿</span></div>
+
+      <section id="hotel-section" class="section-card reveal-section">
+        <img
+          src="assets/hotel-cover.png"
+          alt="Alojamiento"
+          class="section-cover-img"
+        >
+
+        <div class="hotel-overlay">
+          <a
+            class="hotel-whatsapp novia-btn"
+            href="https://wa.me/5215529014491"
+            target="_blank"
+            rel="noopener"
+            aria-label="Contactar a Yarenci por WhatsApp"
+          ></a>
+
+          <a
+            class="hotel-whatsapp novio-btn"
+            href="https://wa.me/5215542428607"
+            target="_blank"
+            rel="noopener"
+            aria-label="Contactar a Giohan por WhatsApp"
+          ></a>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><span>✿</span></div>
+
+      <section id="gifts-rsvp-section" class="section-card reveal-section">
+        <img
+          src="assets/gifts-rsvp-cover.png"
+          alt="Mesa de regalos y confirmación de asistencia"
+          class="section-cover-img"
+        >
+
+        <div class="gifts-rsvp-overlay">
+          <a
+            class="gift-link amazon-link"
+            href="https://www.amazon.com.mx/wedding/share/Boda-Yare-Giohan"
+            target="_blank"
+            rel="noopener"
+            aria-label="Abrir mesa de regalos de Amazon"
+          ></a>
+
+          <a
+            class="gift-link liverpool-link"
+            href="https://mesaderegalos.liverpool.com.mx/gestiondeeventos/listaderegalos/52024625"
+            target="_blank"
+            rel="noopener"
+            aria-label="Abrir mesa de regalos de Liverpool"
+          ></a>
+
+          <button
+            class="rsvp-click yes-rsvp"
+            type="button"
+            data-rsvp="yes"
+            aria-label="Confirmar asistencia"
+          ></button>
+
+          <button
+            class="rsvp-click no-rsvp"
+            type="button"
+            data-rsvp="no"
+            aria-label="Confirmar que no podré asistir"
+          ></button>
+        </div>
       </section>
     </main>
 
